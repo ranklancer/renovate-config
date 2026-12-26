@@ -26,6 +26,25 @@
       "matchUpdateTypes": ["major"],
       "automerge": false,
       "labels": ["major-update"]
+    },
+    {
+      "description": "The SLSA generator must be referenced by tag, not digest (slsa-github-generator RENOVATE.md).",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["slsa-framework/slsa-github-generator"],
+      "pinDigests": false
+    },
+    {
+      "description": "Offer Go 1.26 for setup-go as one PR that a person merges. Raise allowedVersions to move to a newer Go.",
+      "matchManagers": ["github-actions"],
+      "matchDepNames": ["go"],
+      "matchDepTypes": ["uses-with"],
+      "matchRepositories": ["ranklancer/juridical", "ranklancer/ecumene"],
+      "overrideDatasource": "golang-version",
+      "overridePackageName": "go",
+      "extractVersion": "^(?<version>.+)$",
+      "allowedVersions": "<1.27",
+      "groupName": "go toolchain",
+      "automerge": false
     }
   ]
 }
