@@ -38,7 +38,7 @@
       "matchManagers": ["github-actions"],
       "matchDepNames": ["go"],
       "matchDepTypes": ["uses-with"],
-      "matchRepositories": ["ranklancer/juridical", "ranklancer/ecumene"],
+      "matchRepositories": ["ranklancer/juridical", "ranklancer/ecumene", "maethrillian-mysterium/juridical", "maethrillian-mysterium/ecumene"],
       "overrideDatasource": "golang-version",
       "overridePackageName": "go",
       "extractVersion": "^(?<version>.+)$",
